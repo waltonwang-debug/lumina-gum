@@ -377,3 +377,37 @@
                                 <span className="text-emerald-700 italic">release calm.</span>
                             </h1>
                             <p className="text-lg text-stone-6
+<a href="#shop" onClick={(e) => scrollToSection(e, 'shop')} className="bg-emerald-800 text-white px-8 py-4 rounded-full font-medium hover:bg-emerald-900 transition flex items-center justify-center group shadow-lg shadow-emerald-900/20 cursor-pointer">
+                                    Get Your First Box
+                                    <Icon name="ArrowRight" size={18} className="ml-2 group-hover:translate-x-1 transition" />
+                                </a>
+                                <a href="#ingredients" onClick={(e) => scrollToSection(e, 'ingredients')} className="bg-white border border-stone-300 text-stone-700 px-8 py-4 rounded-full font-medium hover:bg-stone-50 transition flex items-center justify-center cursor-pointer">
+                                    Explore Ingredients
+                                </a>
+                            </div>
+                        </div>
+                        <div className="flex-1 relative w-full">
+                            <div className="aspect-[4/5] bg-stone-200 rounded-3xl overflow-hidden shadow-2xl relative">
+                                <FallbackImage 
+                                    src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                                    alt="[Aesthetic woman working]" 
+                                    className="object-cover w-full h-full absolute inset-0"
+                                />
+                            </div>
+                        </div>
+                    </section>
+
+                    {/* Footer - 简化版示例，确保闭合 */}
+                    <footer className="bg-stone-900 text-stone-400 py-16 text-center">
+                        <p>&copy; 2024 Lumina Wellness Inc.</p>
+                    </footer>
+                </div>
+            );
+        }
+
+        // 渲染到页面
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>
